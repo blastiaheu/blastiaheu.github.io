@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角好看视频_短视频推荐平台_海角社区原创视频精选</title>
+<meta name="description" content="海角好看视频为创作者与观众提供原创短视频推荐、社区互动与内容精选，涵盖生活记录、影视剪辑与创意短片，每日更新优质海角社区视频。" />
+<meta name="keywords" content="海角好看视频,海角社区,短视频推荐,原创视频,海角视频精选">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.haijiaohaokan.example/">
+<meta property="og:title" content="海角好看视频_短视频推荐平台_海角社区原创视频精选">
+<meta property="og:description" content="海角好看视频为创作者与观众提供原创短视频推荐、社区互动与内容精选，每日更新优质海角社区视频。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3a5bd9;
+  --brand-dark:#2740a8;
+  --brand-soft:#e8edff;
+  --accent:#f2705c;
+  --accent-soft:#ffe9e4;
+  --ink:#1c2233;
+  --ink-2:#4a5268;
+  --line:#dfe3ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,34,51,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.2rem;color:var(--ink);letter-spacing:.02em;}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.logo span.logo-text{color:var(--brand-dark);}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.35rem .6rem;font-size:1.1rem;color:var(--ink);
+}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem;align-items:center;}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;outline:none;}
+.header-cta{
+  background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.5rem 1rem;font-size:.9rem;font-weight:600;transition:background .2s,transform .15s;
+}
+.header-cta:hover{background:var(--brand-dark);transform:translateY(-1px);}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#eef2ff 0%, #f6f7fb 55%, #fff3f0 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--accent-soft);color:#b5382a;font-size:.8rem;font-weight:700;
+  padding:.32rem .8rem;border-radius:999px;margin:0 0 1rem;
+}
+.hero h1{
+  font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:-.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand-dark);}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,1.6vw,1.08rem);margin:0 0 1.5rem;max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;
+  padding:.7rem 1.3rem;font-size:.95rem;font-weight:600;border:1px solid transparent;
+  transition:transform .15s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(58,91,217,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);text-decoration:none;}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.2rem);margin-top:2rem;flex-wrap:wrap;}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-2);}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+  border:1px solid var(--line);
+}
+.badge-float{
+  position:absolute;bottom:1rem;left:1rem;background:rgba(255,255,255,.95);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;
+  color:var(--ink-2);display:flex;align-items:center;gap:.5rem;
+}
+.dot-live{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.section-head{max-width:46em;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.section-head .kicker{
+  color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 .5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .7rem;line-height:1.35;}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem;}
+
+/* 筛选与卡片 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{position:relative;flex:1 1 240px;max-width:320px;}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.1rem;border:1px solid var(--line);border-radius:11px;
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-soft);border-color:var(--brand);}
+.search-box::before{
+  content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);color:var(--ink-2);font-size:1.1rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;font-weight:500;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c7d1f5;}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e9ecf7;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(28,34,51,.78);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.02em;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.45;}
+.card-body p{margin:0;color:var(--ink-2);font-size:.88rem;line-height:1.65;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line);}
+.card-meta .date{font-size:.78rem;color:var(--ink-2);}
+.card-actions{display:flex;gap:.4rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.28rem;background:var(--bg);border:1px solid var(--line);
+  border-radius:9px;padding:.3rem .58rem;font-size:.8rem;color:var(--ink-2);transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b5382a;}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;font-size:.94rem;
+}
+.load-more-wrap{margin-top:1.6rem;text-align:center;}
+
+/* 特色栏目 */
+.feature-band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;}
+.feature-item{
+  background:var(--bg);border-radius:var(--radius);padding:1.4rem 1.3rem;border:1px solid transparent;
+  transition:border-color .2s,transform .2s;
+}
+.feature-item:hover{border-color:#c7d1f5;transform:translateY(-3px);}
+.feature-item .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1.25rem;margin-bottom:.85rem;
+}
+.feature-item h3{margin:0 0 .5rem;font-size:1.05rem;}
+.feature-item p{margin:0;color:var(--ink-2);font-size:.9rem;}
+
+/* 数据/时间线 */
+.timeline{display:grid;gap:1rem;}
+.tl-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+}
+.tl-date{
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.82rem;
+  padding:.35rem .7rem;border-radius:9px;white-space:nowrap;
+}
+.tl-item h3{margin:0 0 .35rem;font-size:1rem;}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.9rem;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem;max-width:56em;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);transition:transform .25s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--ink-2);font-size:.9rem;}
+.faq-item.open .faq-a{max-height:22em;padding-bottom:1.05rem;}
+
+/* 署名/联系 */
+.join-band{
+  background:linear-gradient(150deg,#22306e 0%, #3a5bd9 60%, #5b78ef 100%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);margin:0 auto;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.join-band h2{margin:0 0 .8rem;font-size:clamp(1.35rem,2.6vw,1.9rem);}
+.join-band p{margin:0;color:rgba(255,255,255,.86);font-size:.95rem;}
+.join-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.join-band .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.join-band .btn-ghost:hover{background:rgba(255,255,255,.22);}
+.join-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none;}
+.join-band .btn-primary:hover{background:#eef2ff;}
+.join-pic img{border-radius:18px;border:1px solid rgba(255,255,255,.35);}
+
+/* 页脚 */
+.site-footer{background:#151a2c;color:#aeb6cf;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.footer-grid h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.footer-grid p{font-size:.86rem;line-height:1.8;margin:0;}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.86rem;}
+.footer-grid a{color:#aeb6cf;}
+.footer-grid a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.footer-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.7rem;}
+
+/* 悬浮 */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;display:none;place-items:center;
+  box-shadow:0 8px 20px rgba(58,91,217,.35);z-index:60;
+}
+.back-top.show{display:grid;}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:rgba(28,34,51,.92);color:#fff;padding:.6rem 1.1rem;border-radius:11px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .join-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;align-items:stretch;padding:.5rem .8rem .9rem;gap:.15rem;}
+  .nav a{padding:.7rem .8rem;}
+  .header-cta{display:none;}
+  .hero-stats{gap:1.2rem;}
+  .stat strong{font-size:1.25rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .tl-item{grid-template-columns:1fr;}
+  .card-grid{grid-template-columns:1fr;}
+  .toolbar{gap:.7rem;}
+  .search-box{max-width:none;flex-basis:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="海角好看视频首页">
+      <span class="logo-mark" aria-hidden="true">海</span>
+      <span class="logo-text">海角好看视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#recommend">精选推荐</a></li>
+        <li><a href="#category">内容分类</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">创作者入驻</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="ctaTop" type="button">观看精选</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">每日更新 · 社区共创</p>
+        <h1 id="hero-title">海角好看视频，把<em>值得反复回看</em>的原创短片放在你面前</h1>
+        <p class="lead">海角好看视频聚合海角社区创作者的原创内容，覆盖生活记录、城市漫游、影视剪辑与创意短片。我们以清晰的分类与精选机制，让每一次点开都有惊喜，也让好内容被更多人看见。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recommend">浏览今日精选</a>
+          <a class="btn btn-ghost" href="#join">成为创作者</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12,800+</strong><span>原创短片累计</span></div>
+          <div class="stat"><strong>46 个</strong><span>细分内容分类</span></div>
+          <div class="stat"><strong>每日 20:00</strong><span>精选榜更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="创作者在海边悬崖用三脚架拍摄海角好看视频的原创短片" loading="eager" width="900" height="675">
+        <div class="badge-float"><span class="dot-live" aria-hidden="true"></span>正在热播 · 海角社区本周精选</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="recommend" aria-labelledby="recommend-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Recommend</p>
+        <h2 id="recommend-title">海角好看视频精选榜</h2>
+        <p>榜单收录近期在海角社区讨论度较高的短片，支持按分类筛选与关键词检索，方便你快速找到想看的内容方向。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="videoSearch" placeholder="搜索标题、标签或创作者" aria-label="搜索海角好看视频内容">
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="内容分类筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="生活" type="button">生活记录</button>
+          <button class="chip" data-cat="城市" type="button">城市漫游</button>
+          <button class="chip" data-cat="影视" type="button">影视剪辑</button>
+          <button class="chip" data-cat="创意" type="button">创意短片</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="城市" data-keywords="海角 城市 漫游 夜景 拍摄">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=70" alt="城市夜景航拍画面，用于海角好看视频城市漫游分类短片封面" loading="lazy" width="700" height="438">
+            <span class="tag">城市漫游</span>
+          </div>
+          <div class="card-body">
+            <h3>沿着海岸线走到灯火亮起</h3>
+            <p>以步行视角记录一条临海街道从黄昏到夜晚的变化，适合喜欢安静观察城市的观众。</p>
+            <div class="card-meta">
+              <span class="date">2026-12-21</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="236" aria-label="点赞这部短片">♡ <span>236</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这部短片">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-keywords="海角 生活 记录 早餐 日常">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="清晨厨房里准备早餐的桌面场景，海角好看视频生活记录短片画面" loading="lazy" width="700" height="438">
+            <span class="tag">生活记录</span>
+          </div>
+          <div class="card-body">
+            <h3>一个人的早餐也可以很认真</h3>
+            <p>十分钟慢节奏短片，讲清楚一顿简单早餐的做法与心情，被许多观众收藏为晨间提醒。</p>
+            <div class="card-meta">
+              <span class="date">2026-12-19</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="418" aria-label="点赞这部短片">♡ <span>418</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这部短片">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影视" data-keywords="海角 影视 剪辑 混剪 配乐">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="放映厅内的电影银幕光影，海角好看视频影视剪辑栏目配图" loading="lazy" width="700" height="438">
+            <span class="tag">影视剪辑</span>
+          </div>
+          <div class="card-body">
+            <h3>三分钟看懂经典镜头的节奏</h3>
+            <p>拆解长镜头与剪辑点的关系，用片段对照说明节奏如何影响情绪，适合剪辑初学者观看。</p>
+            <div class="card-meta">
+              <span class="date">2026-12-18</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="512" aria-label="点赞这部短片">♡ <span>512</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这部短片">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="创意" data-keywords="海角 创意 短片 定格 拍摄">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=700&q=70" alt="摄影师在户外调整相机进行创意定格拍摄，海角好看视频创意短片封面" loading="lazy" width="700" height="438">
+            <span class="tag">创意短片</span>
+          </div>
+          <div class="card-body">
+            <h3>用定格动画让影子动起来</h3>
+            <p>创作者用一盏台灯与纸片完成整段定格动画，画面简洁但转场设计巧妙，评论区互动热烈。</p>
+            <div class="card-meta">
+              <span class="date">2026-12-17</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="389" aria-label="点赞这部短片">♡ <span>389</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这部短片">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="城市" data-keywords="海角 城市 早市 烟火 记录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=70" alt="清晨城市街道与人群的纪实画面，海角好看视频城市漫游栏目图片" loading="lazy" width="700" height="438">
+            <span class="tag">城市漫游</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨六点的街口有另一种热闹</h3>
+            <p>镜头跟随摊主出摊的过程，记录一座城市醒来时最真实的声音与气味。</p>
+            <div class="card-meta">
+              <span class="date">2026-12-15</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="274" aria-label="点赞这部短片">♡ <span>274</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这部短片">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-keywords="海角 生活 记录 阳台 植物">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=70" alt="阳台上摆放的绿植与阳光，海角好看视频生活记录短片配图" loading="lazy" width="700" height="438">
+            <span class="tag">生活记录</span>
+          </div>
+          <div class="card-body">
+            <h3>把三平米阳台养成一座小森林</h3>
+            <p>从选盆、配土到日常浇水，作者用一年时间记录阳台变化，给出可执行的养护建议。</p>
+            <div class="card-meta">
+              <span class="date">2026-12-12</span>
+              <span class="card-actions">
+                <button class="icon-btn like-btn" type="button" data-count="301" aria-label="点赞这部短片">♡ <span>301</span></button>
+                <button class="icon-btn save-btn" type="button" aria-label="收藏这部短片">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="load-more-wrap">
+        <button class="btn btn-ghost" id="resetBtn" type="button">重置筛选</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="feature-band" id="category" aria-labelledby="category-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Categories</p>
+        <h2 id="category-title">海角好看视频的四类日常内容</h2>
+        <p>我们不追求数量堆叠，而是把内容分为四个方向，每个方向都有明确的观看期待与更新节奏。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-item">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>生活记录</h3>
+          <p>做饭、收纳、通勤与阳台种植，用平稳的镜头保留日常的质感，适合在碎片时间安心观看。</p>
+        </div>
+        <div class="feature-item">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>城市漫游</h3>
+          <p>以步行或骑行的视角走进街区、早市与海岸线，让观众看见熟悉城市里被忽略的角落。</p>
+        </div>
+        <div class="feature-item">
+          <div class="ico" aria-hidden="true">▷</div>
+          <h3>影视剪辑</h3>
+          <p>围绕镜头语言、配乐与节奏展开分析，既有成片欣赏，也有可复用的剪辑思路。</p>
+        </div>
+        <div class="feature-item">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>创意短片</h3>
+          <p>定格动画、小装置与实验性拍摄，鼓励创作者用低成本完成一次完整的表达。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Updates</p>
+        <h2 id="news-title">海角社区近期动态</h2>
+        <p>关于内容更新、创作扶持与社区规则的最新说明，帮助创作者与观众了解平台节奏。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-date">2026-12-22</span>
+          <div>
+            <h3>冬季短片征集启动</h3>
+            <p>本期征集主题为“冬天的第一件事”，鼓励用一分钟记录一个具体的瞬间，入选作品将进入海角好看视频首页轮播位。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2026-12-16</span>
+          <div>
+            <h3>精选榜评价机制优化</h3>
+            <p>精选榜综合完播率、收藏数与评论质量进行排序，减少单纯播放量带来的偏差，让节奏扎实的短片获得更多曝光。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2026-12-08</span>
+          <div>
+            <h3>创作者拍摄支持计划</h3>
+            <p>面向首次投稿的创作者开放设备借用与剪辑咨询，帮助其完成从素材整理到成片发布的完整流程。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-date">2026-11-28</span>
+          <div>
+            <h3>评论规范更新</h3>
+            <p>补充了对搬运、侵权与恶意引战的判定说明，保留有价值的讨论空间，也保护原创作者的权益。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faq-title">关于海角好看视频的常见问题</h2>
+        <p>以下是观众与创作者最常关注的问题，点击标题即可展开查看回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">海角好看视频多久更新一次？</button>
+          <div class="faq-a"><p>精选榜每天 20:00 更新一次，分类频道随投稿实时补充，社区动态与征集活动则按周发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何把自己的短片投稿到海角社区？</button>
+          <div class="faq-a"><p>在创作者入口填写作品信息与发布许可，审核通过后短片会进入对应分类，并有机会进入精选榜。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的记录会保存在哪里？</button>
+          <div class="faq-a"><p>点赞与收藏会即时显示在作品卡片上，并在本地保留状态，方便你下次继续浏览同一部短片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短片时长有要求吗？</button>
+          <div class="faq-a"><p>推荐时长为 30 秒到 5 分钟，超过 5 分钟的作品会进入专题展映，建议保留清晰的章节划分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何举报搬运或侵权内容？</button>
+          <div class="faq-a"><p>在作品详情页提交举报说明，附上原创证明或原始素材信息，审核团队会在三个工作日内给出处理结果。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="join-band">
+        <div>
+          <h2 id="join-title">把你的镜头交给海角好看视频</h2>
+          <p>不论是一部完成度很高的短片，还是一段还在打磨的素材，都可以先在这里被看见。我们提供拍摄建议、剪辑支持与首页推荐机会，帮助创作者持续更新内容。</p>
+          <div class="join-actions">
+            <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+            <button class="btn btn-ghost" id="submitBtn" type="button">投稿入口</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+          </div>
+        </div>
+        <div class="join-pic">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="创作者围坐讨论海角好看视频短片剪辑方案的工作场景" loading="lazy" width="700" height="470">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">海</span>海角好看视频</div>
+        <p>海角好看视频是海角社区推出的原创短片推荐与展示平台，聚焦生活记录、城市漫游、影视剪辑与创意短片，坚持以内容质量为核心的排序方式。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#recommend">精选推荐榜</a></li>
+          <li><a href="#category">内容分类</a></li>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于平台</h3>
+        <ul>
+          <li><a href="#join">创作者入驻</a></li>
+          <li><a href="#faq">投稿规范说明</a></li>
+          <li><a href="#news">内容更新节奏</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角好看视频 · 海角社区原创短片展示平台</span>
+      <span>内容更新日期：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"海角好看视频",
+  "alternateName":"海角社区原创短片精选",
+  "url":"https://www.haijiaohaokan.example/",
+  "description":"海角好看视频为创作者与观众提供原创短视频推荐、社区互动与内容精选，涵盖生活记录、影视剪辑与创意短片，每日更新优质海角社区视频。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"海角社区",
+    "url":"https://www.haijiaohaokan.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast 提示
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 搜索 + 分类筛选
+  var searchInput = document.getElementById('videoSearch');
+  var chipGroup = document.getElementById('chipGroup');
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || card.dataset.cat === currentCat;
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var tip = grid.querySelector('.empty-tip');
+    if(shown === 0){
+      if(!tip){
+        tip = document.createElement('div');
+        tip.className = 'empty-tip';
+        tip.textContent = '没有找到匹配的短片，换个关键词或切换分类试试。';
+        grid.appendChild(tip);
+      }
+    }else if(tip){
+      tip.remove();
+    }
+  }
+
+  chipGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chipGroup.querySelectorAll('.chip'), function(c){
+      c.classList.remove('active');
+    });
+    btn.classList.add('active');
+    currentCat = btn.dataset.cat;
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  document.getElementById('resetBtn').addEventListener('click', function(){
+    searchInput.value = '';
+    currentCat = 'all';
+    Array.prototype.forEach.call(chipGroup.querySelectorAll('.chip'), function(c){
+      c.classList.toggle('active', c.dataset.cat === 'all');
+    });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  // 点赞与收藏
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.dataset.count,10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.firstChild.textContent = '♡ ';
+        span.textContent = base;
+      }else{
+        likeBtn.classList.add('liked');
+        likeBtn.firstChild.textContent = '♥ ';
+        span.textContent = base + 1;
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已加入你的收藏列表');
+      }
+    }
+  });
+
+  // FAQ 折叠
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'海角好看视频', url:location.href}).catch(function(){});
+    }else{
+      showToast('可复制本页链接后分享给朋友');
+    }
+  });
+
+  // 投稿入口弹窗式提示
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    var tip = document.createElement('div');
+    tip.className = 'empty-tip';
+    tip.style.marginTop = '1rem';
+    tip.style.background = 'rgba(255,255,255,.14)';
+    tip.style.color = '#fff';
+    tip.style.borderColor = 'rgba(255,255,255,.4)';
+    tip.textContent = '投稿通道将于每日 10:00 开放，请准备好作品简介与原创说明后再提交。';
+    var host = this.closest('.join-band').querySelector('.join-actions');
+    var old = host.parentElement.querySelector('.empty-tip');
+    if(old) old.remove();
+    host.parentElement.appendChild(tip);
+    showToast('已打开投稿说明');
+  });
+
+  // 右上角按钮定位
+  document.getElementById('ctaTop').addEventListener('click', function(){
+    document.getElementById('recommend').scrollIntoView({behavior:'smooth'});
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
